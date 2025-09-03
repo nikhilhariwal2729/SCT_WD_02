@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#stopwatch-display {
+    font-size: 3em;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 20px 0;
+}
+
+.buttons button {
+    font-size: 1em;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+#start-btn { background-color: #4CAF50; }
+#pause-btn { background-color: #FF9800; }
+#reset-btn { background-color: #f44336; }
+#lap-btn { background-color: #2196F3; }
+
+#laps-list {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+#laps-list li {
+    background: #eee;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    font-family: 'Courier New', Courier, monospace;
+}
